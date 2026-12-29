@@ -2,7 +2,7 @@
 
 > CLI Issue Management for Code Repositories
 
-**Latest Release Notes: [v2026.11](https://issu.dev/blog/whats-new-202611/)**
+**Latest Release Notes: [v2026.12](https://issu.dev/blog/whats-new-202612/)**
 
 [:speech_balloon: Discussions](https://issu.dev/docs/references/mailing-lists/)\
 [:book: Docs](https://issu.dev/docs/)\
